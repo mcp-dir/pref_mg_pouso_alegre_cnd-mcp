@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/pref_mg_pouso_alegre_cnd-mcp",
+  "title": "Prefeitura MG Pouso Alegre: Certidão Negativa de Débitos",
+  "description": "Prefeitura MG Pouso Alegre: Clearance Certificate (Debts), official-source lookup. Platform-hosted, ",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/pref_mg_pouso_alegre_cnd-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_pref_mg_pouso_alegre_cnd"
+    }
+  ]
+}
